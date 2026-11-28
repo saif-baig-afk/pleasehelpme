@@ -1,0 +1,4 @@
+,dtype,n_unique,n_missing,pct_missing
+date,datetime64[ns],104,0,0.0
+airport_iata,string,154,0,0.0
+airport_traffic,float64,10021,1056,8.71

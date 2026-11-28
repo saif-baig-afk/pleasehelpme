@@ -1,0 +1,7 @@
+step,dataset,rows_before,rows_after,rows_removed,detail
+"drop invalid rows (otp outside 0-100, bad date/airport)",performance,2633,2633,0,rejected rows saved to interim/rejected_performance_rows.csv
+"drop duplicate (date, airport, airline)",performance,2633,2633,0,
+drop duplicate airport-month traffic rows,traffic,12130,12130,0,airport_traffic = passengers
+drop exact duplicate schedule rows,schedules,33734,33616,118,
+map schedule city names to IATA codes,schedules,33616,33616,0,0 unmapped endpoints left NaN
+"flag valid_from > valid_to (kept, excluded from monthly expansion)",schedules,33616,33616,0,0 inconsistent rows

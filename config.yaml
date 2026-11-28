@@ -1,0 +1,54 @@
+# Central configuration. All scripts read this file.
+seed: 42
+
+sources:
+  ourairports_url: "https://davidmegginson.github.io/ourairports-data/airports.csv"
+  hf_schedule_repo: "Gokul99400/IndianDomesticAirlineDataset"
+  open_meteo_archive_url: "https://archive-api.open-meteo.com/v1/archive"
+
+weather:
+  start_date: "2018-01-01"
+  end_date: "2026-09-30"
+  daily_vars:
+    - temperature_2m_mean
+    - precipitation_sum
+    - wind_speed_10m_max
+    - wind_gusts_10m_max
+    - relative_humidity_2m_mean
+    - cloud_cover_mean
+  pause_seconds: 0.25          # be polite to the free API
+  max_airports: null          # set e.g. 30 to download fewer airports
+
+# Observation level of the primary analytical table
+entity_cols: ["airport_iata", "airline"]   # panel entity; cluster-robust SEs use airport_iata
+cluster_col: "airport_iata"
+time_col: "date"
+
+targets:
+  primary: "otp_pct"            # OTP_PERCENTAGE
+  alternative: "delay_rate_pct" # DELAY_RATE_PERCENTAGE = 100 - otp_pct (only if not otherwise supplied)
+
+# Phase 1 (explanatory, contemporaneous) variables. Only those present are used.
+phase1:
+  simple_predictor: "airport_traffic"
+  numeric: ["airport_traffic", "cancellation_rate_pct", "precip_mm", "wind_max_kmh", "temp_mean_c", "humidity_pct", "sched_weekly_departures"]
+  categorical: ["airline", "season", "region"]
+
+# Phase 2 (predictive) variables. Strictly lagged / known-in-advance information.
+phase2:
+  numeric: ["otp_lag1", "otp_lag12", "airport_traffic_lag1", "cancellation_rate_lag1",
+            "precip_clim", "wind_clim", "temp_clim", "humidity_clim",
+            "sched_weekly_departures", "peak_share", "weekend_days", "month_sin", "month_cos"]
+  categorical: ["airline", "season", "region"]
+  test_fraction: 0.2            # most recent 20% of months are the held-out test set
+  n_splits: 5                   # TimeSeriesSplit folds inside the training set
+  bootstrap_reps: 1000
+  top_k_features: 10
+
+# Indian seasons (IMD convention) -- documented in README
+seasons:
+  winter: [12, 1, 2]
+  summer_premonsoon: [3, 4, 5]
+  monsoon: [6, 7, 8, 9]
+  post_monsoon: [10, 11]
+peak_hours: [[6, 10], [17, 21]]   # local hour windows, start inclusive / end exclusive

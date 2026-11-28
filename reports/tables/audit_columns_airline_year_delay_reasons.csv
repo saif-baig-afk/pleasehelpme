@@ -1,0 +1,17 @@
+,dtype,n_unique,n_missing,pct_missing
+year,int64,3,0,0.0
+airline,object,8,0,0.0
+total_departures,int64,22,0,0.0
+flights_on_time,int64,22,0,0.0
+flights_delayed,int64,22,0,0.0
+otp_pct_annual,float64,20,0,0.0
+passenger_baggage,int64,22,0,0.0
+ramp,int64,20,0,0.0
+technical,int64,21,0,0.0
+operational,int64,21,0,0.0
+reactionary,int64,22,0,0.0
+airport,int64,22,0,0.0
+weather,int64,22,0,0.0
+atc,int64,22,0,0.0
+misc,int64,20,0,0.0
+source,object,1,0,0.0

@@ -1,0 +1,6 @@
+,dtype,n_unique,n_missing,pct_missing
+origin,object,99,0,0.0
+destination,object,106,0,0.0
+airline,object,14,0,0.0
+weekly_frequency,int64,325,0,0.0
+n_flights,int64,104,0,0.0

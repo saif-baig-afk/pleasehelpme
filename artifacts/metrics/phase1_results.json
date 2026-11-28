@@ -1,0 +1,91 @@
+{
+  "n_rows": 2633,
+  "n_airports": 10,
+  "n_airlines": 11,
+  "date_min": "2019-01-01",
+  "date_max": "2026-09-01",
+  "numeric_predictors": [
+    "airport_traffic",
+    "cancellation_rate_pct",
+    "precip_mm",
+    "wind_max_kmh",
+    "temp_mean_c",
+    "humidity_pct",
+    "sched_weekly_departures"
+  ],
+  "categorical_predictors": [
+    "airline",
+    "season",
+    "region"
+  ],
+  "simple_predictor": "airport_traffic",
+  "reactionary_share_mean_pct": 64.73913043478261,
+  "simple": {
+    "n_obs": 2590,
+    "r_squared": 0.08438418642286549,
+    "adj_r_squared": 0.08403039360463627,
+    "f_statistic": 238.51299991115587,
+    "f_pvalue": 1.539838359147577e-51,
+    "aic": 21965.61373637951,
+    "bic": 21977.332562688898,
+    "cov_type": "nonrobust",
+    "equation": "otp_pct = 86.2405 + -0.000004 * airport_traffic",
+    "pearson_r": -0.290489563363067,
+    "n": 2590
+  },
+  "multiple": {
+    "formula": "Q('otp_pct') ~ Q('airport_traffic') + Q('cancellation_rate_pct') + Q('precip_mm') + Q('wind_max_kmh') + Q('temp_mean_c') + Q('humidity_pct') + Q('sched_weekly_departures') + C(Q('airline')) + C(Q('season')) + C(Q('region'))",
+    "ols": {
+      "n_obs": 2157,
+      "r_squared": 0.4651461296605439,
+      "adj_r_squared": 0.45937883523119205,
+      "f_statistic": 80.6523986868517,
+      "f_pvalue": 2.6300724674011315e-269,
+      "aic": 16877.335998975293,
+      "bic": 17013.57136648863,
+      "cov_type": "nonrobust"
+    },
+    "hc3": {
+      "n_obs": 2157,
+      "r_squared": 0.4651461296605439,
+      "adj_r_squared": 0.45937883523119205,
+      "f_statistic": 79.95511161785019,
+      "f_pvalue": 5.57201245752795e-259,
+      "aic": 16877.335998975293,
+      "bic": 17013.57136648863,
+      "cov_type": "HC3"
+    },
+    "cluster": {
+      "n_obs": 2157,
+      "r_squared": 0.4651461296605439,
+      "adj_r_squared": 0.45937883523119205,
+      "f_statistic": 4430872114573.911,
+      "f_pvalue": 1.1336675129339758e-31,
+      "aic": 16877.335998975293,
+      "bic": 17013.57136648863,
+      "cov_type": "cluster"
+    }
+  },
+  "multiple_interpretation": [
+    "Q('cancellation_rate_pct'): a one-unit increase is associated with 1.035 lower otp_pct (holding other variables fixed); statistically significant (p=0.0000). Association only - not proof of causation.",
+    "C(Q('season'))[T.winter]: a one-unit increase is associated with 7.627 lower otp_pct (holding other variables fixed); statistically significant (p=0.0000). Association only - not proof of causation.",
+    "Q('airport_traffic'): a one-unit increase is associated with 0.000 lower otp_pct (holding other variables fixed); statistically significant (p=0.0000). Association only - not proof of causation.",
+    "C(Q('region'))[T.North]: a one-unit increase is associated with 20.938 higher otp_pct (holding other variables fixed); statistically significant (p=0.0000). Association only - not proof of causation.",
+    "C(Q('airline'))[T.IndiGo]: a one-unit increase is associated with 10.140 higher otp_pct (holding other variables fixed); statistically significant (p=0.0009). Association only - not proof of causation.",
+    "C(Q('region'))[T.South]: a one-unit increase is associated with 6.984 higher otp_pct (holding other variables fixed); statistically significant (p=0.0010). Association only - not proof of causation.",
+    "C(Q('airline'))[T.Akasa Air]: a one-unit increase is associated with 9.657 higher otp_pct (holding other variables fixed); statistically significant (p=0.0031). Association only - not proof of causation.",
+    "C(Q('season'))[T.post_monsoon]: a one-unit increase is associated with 3.219 lower otp_pct (holding other variables fixed); statistically significant (p=0.0079). Association only - not proof of causation."
+  ],
+  "fixed_effects": {
+    "n_obs": 2157,
+    "r_squared": 0.48080256470786953,
+    "adj_r_squared": 0.4747115577241514,
+    "f_statistic": 108.07614096531249,
+    "f_pvalue": 4.329074425184984e-05,
+    "aic": 16817.252943133375,
+    "bic": 16964.841257939494,
+    "cov_type": "cluster"
+  },
+  "cv_mean_rmse": 15.110332595481761,
+  "cv_std_rmse": 5.15088983430326
+}

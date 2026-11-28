@@ -1,0 +1,30 @@
+,correlation,variance_threshold,select_k_best_F,mutual_information,rfe,random_forest,ols_significance,votes
+otp_lag1,True,True,True,True,True,True,True,7
+airport_traffic_lag1,True,True,True,True,True,True,True,7
+sched_weekly_departures,True,True,True,True,False,True,True,6
+otp_lag12,True,True,True,True,False,True,False,5
+airline_AirAsia India,True,True,True,False,True,False,True,5
+airline_Alliance Air,True,True,True,False,True,False,True,5
+peak_share,False,True,False,True,False,True,True,4
+month_cos,True,True,True,False,False,False,True,4
+wind_clim,False,True,False,True,False,True,True,4
+region_South,True,True,True,False,False,False,True,4
+region_West,True,True,True,False,False,False,True,4
+precip_clim,False,True,False,True,False,True,False,3
+cancellation_rate_lag1,False,True,False,True,False,True,False,3
+season_winter,True,True,True,False,False,False,False,3
+airline_Vistara,False,True,False,False,True,False,True,3
+humidity_clim,False,True,False,True,False,True,False,3
+month_sin,False,True,False,False,False,True,True,3
+airline_IndiGo,False,True,False,False,True,False,True,3
+airline_Akasa Air,False,True,False,False,True,False,True,3
+weekend_days,False,True,False,False,False,False,True,2
+temp_clim,False,True,False,True,False,False,False,2
+airline_SpiceJet,False,True,False,False,False,False,True,2
+season_post_monsoon,False,True,False,False,True,False,False,2
+region_North,False,True,False,False,True,False,False,2
+airline_Air India Group,False,True,False,False,True,False,False,2
+airline_Jet Airways,False,True,False,False,False,False,False,1
+airline_Go First,False,True,False,False,False,False,False,1
+airline_Air India,False,True,False,False,False,False,False,1
+season_summer_premonsoon,False,True,False,False,False,False,False,1

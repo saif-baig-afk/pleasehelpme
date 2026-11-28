@@ -1,0 +1,37 @@
+state,region,airports_in_reference,airports_with_performance,airports_with_schedules,airports_with_weather
+Andaman and Nicobar Islands,Islands,2,0,1,1
+Andhra Pradesh,South,7,0,4,4
+Arunachal Pradesh,North-East,6,0,2,1
+Assam,North-East,7,1,7,3
+Bihar,East,5,0,3,2
+Chandigarh,North,1,0,1,1
+Chhattisgarh,Central,4,0,2,3
+Dadra and Nagar Haveli and Daman and Diu,West,2,0,1,2
+Delhi,North,1,1,1,1
+Goa,West,2,0,1,2
+Gujarat,West,11,1,9,8
+Haryana,North,1,0,0,0
+Himachal Pradesh,North,3,0,3,0
+Jammu and Kashmir,North,3,0,2,3
+Jharkhand,East,3,0,1,1
+Karnataka,South,10,1,7,5
+Kerala,South,4,1,4,3
+Ladakh,North,1,0,1,1
+Lakshadweep,Islands,1,0,1,0
+Madhya Pradesh,Central,9,0,4,7
+Maharashtra,West,17,1,9,13
+Manipur,North-East,1,0,1,1
+Meghalaya,North-East,1,0,1,0
+Mizoram,North-East,1,0,1,0
+Nagaland,North-East,1,0,1,0
+Odisha,East,5,0,2,1
+Puducherry,South,1,0,1,0
+Punjab,North,6,0,2,1
+Rajasthan,North,7,0,6,3
+Sikkim,North-East,1,0,1,1
+Tamil Nadu,South,8,1,6,3
+Telangana,South,4,1,1,1
+Tripura,North-East,4,0,1,1
+Uttar Pradesh,North,18,1,7,7
+Uttarakhand,North,1,0,1,1
+West Bengal,East,6,1,3,4

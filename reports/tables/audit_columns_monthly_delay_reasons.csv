@@ -1,0 +1,16 @@
+,dtype,n_unique,n_missing,pct_missing
+year,int64,8,0,0.0
+month,int64,12,0,0.0
+overall_cancellation_rate_pct,float64,83,0,0.0
+source_file,object,92,0,0.0
+page,int64,4,0,0.0
+pax_pct,float64,8,0,0.0
+ramp_pct,float64,4,0,0.0
+tech_pct,float64,12,0,0.0
+ops_pct,float64,10,0,0.0
+reactionary_pct,float64,23,0,0.0
+airport_pct,float64,11,0,0.0
+weather_pct,float64,13,0,0.0
+atc_pct,float64,17,0,0.0
+misc_pct,float64,7,0,0.0
+date,datetime64[ns],92,0,0.0

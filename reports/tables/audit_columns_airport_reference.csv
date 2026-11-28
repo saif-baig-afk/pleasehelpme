@@ -1,0 +1,11 @@
+,dtype,n_unique,n_missing,pct_missing
+airport_name,object,165,0,0.0
+airport_iata,object,165,0,0.0
+icao_code,object,165,0,0.0
+city,object,153,10,6.06
+state,object,36,0,0.0
+region,object,7,0,0.0
+latitude,float64,165,0,0.0
+longitude,float64,165,0,0.0
+airport_type,object,3,0,0.0
+scheduled_service,object,2,0,0.0

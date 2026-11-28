@@ -1,0 +1,12 @@
+,dtype,n_unique,n_missing,pct_missing
+year,int64,8,0,0.0
+month,int64,12,0,0.0
+airport_iata,string,10,0,0.0
+airline,object,11,0,0.0
+airline_raw,object,15,0,0.0
+otp_pct,float64,619,0,0.0
+source_file,object,1,0,0.0
+page,int64,7,0,0.0
+source_note,object,350,0,0.0
+cancellation_rate_pct,float64,256,0,0.0
+date,datetime64[ns],92,0,0.0

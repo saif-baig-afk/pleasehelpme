@@ -1,0 +1,8 @@
+Assumption,Test,Result,Interpretation,Action Taken
+Linearity,"Ramsey RESET (powers of fitted values, order 2)",p = 0.0001924,Functional form misspecified (nonlinearity/omitted terms),Compare against nonlinear ML models in Phase 2
+Normality of residuals,Jarque-Bera,"JB=2563.45, p=0, skew=-1.58, kurtosis=6.71",Residuals deviate from normal,Large n: point estimates stay consistent; used robust SEs for inference
+Normality of residuals,Shapiro-Wilk,"W=0.8816, p=1.191e-40",Reject normality,Same as above
+Homoscedasticity,Breusch-Pagan,"LM=5.80, p=0.016",Heteroscedasticity detected,Reported HC3 and cluster-robust SEs
+Homoscedasticity,White,"LM=13.62, p=0.001103",Heteroscedasticity detected,Robust SEs
+Independence of errors,"Durbin-Watson (rows ordered by entity, time)",DW=0.526,Positive autocorrelation likely,Cluster-robust SEs by airport; lagged OTP used in Phase 2
+Outliers / influence,"Studentized residuals, leverage, Cook's D",|stud.resid|>3: 39; leverage>2k/n: 210; Cook's D>4/n: 101,"Flagged points may be genuine disruptions (storms, airline collapses)",No observations deleted; flagged rows exported for review

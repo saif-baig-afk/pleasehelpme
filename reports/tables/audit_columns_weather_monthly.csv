@@ -1,0 +1,9 @@
+,dtype,n_unique,n_missing,pct_missing
+date,datetime64[ns],105,0,0.0
+temp_mean_c,float64,7653,0,0.0
+precip_mm,float64,5692,0,0.0
+wind_max_kmh,float64,1394,0,0.0
+humidity_pct,float64,6849,0,0.0
+cloud_pct,float64,7160,40,0.45
+rainy_days,int64,32,0,0.0
+airport_iata,object,85,0,0.0

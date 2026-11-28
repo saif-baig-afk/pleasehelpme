@@ -1,0 +1,16 @@
+figure,interpretation
+eda_hist_otp.png,"Mean 76.5%, median 80.3%, skewness -1.32."
+eda_density_season.png,Compares the shape of the OTP distribution across Indian seasons.
+eda_box_season.png,"Mean OTP by season: monsoon 78.8%, post_monsoon 74.9%, summer_premonsoon 78.5%, winter 72.0%"
+eda_violin_airline.png,Airline-wise OTP spread.
+eda_bar_airline.png,Highest: AirAsia India (86.0%); lowest: Alliance Air (63.5%).
+eda_bar_airport.png,"Airport-wise comparison; association with sample composition, not an operational ranking claim."
+eda_line_monthly.png,Monthly trend; composition of observed airports can change over time.
+eda_stacked_region_season.png,Stacked seasonal composition across Indian regions.
+eda_corr_heatmap.png,Pairwise Pearson correlations (association only).
+eda_pairplot.png,Visual check of linear vs non-linear relationships.
+eda_scatter_predictor.png,"Pearson r = -0.290 (p = 1.54e-51, n = 2590)."
+eda_outliers_otp.png,"Outliers are flagged for review, not deleted."
+eda_state_coverage.png,"Shows all 36 Indian states/UTs and where OTP, schedule, and weather observations exist."
+eda_delay_reasons_annual.png,Reactionary delays are the single largest delay category across airlines (overall 67.3%).
+eda_delay_reasons_monthly.png,Mean monthly reactionary delay share is 64.7% (range 40%-74%).

@@ -1,0 +1,9 @@
+,count,unique,top,freq
+airport_name,165,165,Pakyong Airport,1
+airport_iata,165,165,PYG,1
+icao_code,165,165,VEPY,1
+city,155,153,Rajkot,2
+state,165,36,Uttar Pradesh,18
+region,165,7,North,42
+airport_type,165,3,medium_airport,87
+scheduled_service,165,2,yes,116

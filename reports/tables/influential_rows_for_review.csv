@@ -1,0 +1,21 @@
+date,airport_iata,airline,otp_pct
+2019-04-01,HYD,Jet Airways,0.0
+2020-05-01,DEL,Go First,0.0
+2020-05-01,BOM,Go First,0.0
+2020-05-01,HYD,Go First,0.0
+2020-05-01,BLR,Go First,0.0
+2020-07-01,HYD,Go First,0.0
+2022-10-01,HYD,Go First,0.0
+2020-06-01,HYD,Go First,0.0
+2019-04-01,BOM,Jet Airways,84.2
+2019-04-01,DEL,Jet Airways,86.6
+2024-07-01,BOM,AIX Connect,34.3
+2020-07-01,BOM,Vistara,97.8
+2024-07-01,BOM,SpiceJet,21.6
+2020-05-01,DEL,AirAsia India,80.0
+2023-11-01,BOM,AIX Connect,36.3
+2023-07-01,BOM,AirAsia India,42.5
+2020-05-01,DEL,IndiGo,82.4
+2025-04-01,MAA,Alliance Air,28.6
+2022-11-01,DEL,Go First,34.3
+2024-07-01,BOM,Akasa Air,45.2
